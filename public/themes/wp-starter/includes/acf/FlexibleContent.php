@@ -11,6 +11,11 @@ class PageFlexibleContent extends FieldGroup
 {
     public static $title = 'Flexible Content';
 
+    public function title(): string
+    {
+        return __('Flexible Content', 'package_slug');
+    }
+
     public static $hide_on_screen = [
         'the_content',
     ];

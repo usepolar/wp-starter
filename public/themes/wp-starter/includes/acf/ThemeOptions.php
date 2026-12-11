@@ -10,16 +10,22 @@ class ThemeOptions extends FieldGroup
 
     public static $style = 'seamless';
 
+    public function title(): string
+    {
+        return __('Theme Options', 'package_slug');
+    }
+
     public function __construct()
     {
         parent::__construct();
 
-        acf_add_options_page([
+        // On acf/init, so the title is translated after the text domain loads.
+        add_action('acf/init', fn () => acf_add_options_page([
             'icon_url' => svg_to_base64('adjustments-vertical'),
             'menu_slug' => 'theme_options',
-            'page_title' => static::$title,
+            'page_title' => $this->title(),
             'redirect' => false,
-        ]);
+        ]));
     }
 
     public function fields()

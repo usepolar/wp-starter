@@ -9,6 +9,11 @@ class SEOFields extends FieldGroup
 {
     public static $title = 'SEO';
 
+    public function title(): string
+    {
+        return __('SEO', 'package_slug');
+    }
+
     public static $style = 'seamless';
 
     public function fields()
