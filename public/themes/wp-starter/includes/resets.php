@@ -93,7 +93,7 @@ add_action('admin_bar_menu', function ($menu) {
 
 // Customize the footer text in the WordPress admin dashboard.
 add_filter('admin_footer_text', function () {
-    return 'Code by <a href="https://domo-a.com" target="_blank">DOMO-A</a>';
+    return 'Code by <a href="https://polar.cat" target="_blank">polar.cat</a>';
 });
 
 // Customize the wysiwyg editor
