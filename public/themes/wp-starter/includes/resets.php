@@ -3,6 +3,11 @@
 // Disable the admin bar on the front end.
 show_admin_bar(false);
 
+// Rebuild the URL rules when the structure changes: WordPress saves the new structure but keeps the old rules.
+add_action('permalink_structure_changed', function () {
+    delete_option('rewrite_rules');
+});
+
 // Set permalink structure to use post names.
 $GLOBALS['wp_rewrite']->set_permalink_structure('/%postname%/');
 
