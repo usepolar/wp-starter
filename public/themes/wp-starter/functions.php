@@ -3,8 +3,6 @@
 use PHPMailer\PHPMailer\PHPMailer;
 
 require __DIR__.'/includes/resets.php';
-require __DIR__.'/includes/comments.php';
-require __DIR__.'/includes/security.php';
 require __DIR__.'/includes/helpers.php';
 require __DIR__.'/includes/acf.php';
 require __DIR__.'/includes/seo.php';

@@ -81,17 +81,10 @@ add_action('wp_dashboard_setup', function () {
     }
 });
 
-// Remove the "Comments" menu item from the admin sidebar.
-add_action('admin_menu', function () {
-    remove_menu_page('edit-comments.php');
-});
-
 // Customize the WordPress admin bar by removing certain menu items.
 add_action('admin_bar_menu', function ($menu) {
     // Remove the WordPress logo from the admin bar.
     $menu->remove_node('wp-logo');
-    // Remove the "Comments" item from the admin bar.
-    $menu->remove_node('comments');
     // Remove the "New" content dropdown from the admin bar.
     $menu->remove_node('new-content');
 }, 999);

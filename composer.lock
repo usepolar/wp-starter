@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e5ced4def0401716651fc89c502ace64",
+    "content-hash": "5ad3f115c581a2cd232d52a1d64ba79e",
     "packages": [
         {
             "name": "composer/installers",
@@ -777,6 +777,49 @@
                 }
             ],
             "time": "2026-08-24T00:54:40+00:00"
+        },
+        {
+            "name": "polar/wp-hardening",
+            "version": "v0.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/usepolar/wp-hardening.git",
+                "reference": "d0c6f6112422355db6a891d2a9e0e302c1b81cbf"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/usepolar/wp-hardening/zipball/d0c6f6112422355db6a891d2a9e0e302c1b81cbf",
+                "reference": "d0c6f6112422355db6a891d2a9e0e302c1b81cbf",
+                "shasum": ""
+            },
+            "require": {
+                "composer/installers": "^2.0",
+                "php": "^8.2"
+            },
+            "type": "wordpress-muplugin",
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Victor Guerrero",
+                    "role": "Developer"
+                }
+            ],
+            "description": "A WordPress must-use plugin that closes the usual ways of listing users and guessing passwords.",
+            "keywords": [
+                "hardening",
+                "mu-plugin",
+                "security",
+                "wordpress"
+            ],
+            "support": {
+                "issues": "https://github.com/usepolar/wp-hardening/issues",
+                "source": "https://github.com/usepolar/wp-hardening/tree/v0.1.0"
+            },
+            "time": "2026-12-30T23:33:02+00:00",
+            "published-time": "2026-12-30T23:33:44+00:00"
         },
         {
             "name": "psr/event-dispatcher",
